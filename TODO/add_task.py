@@ -1,4 +1,4 @@
-from tasks import tasks
+from TODO.tasks import tasks
 
 def add_task():
     task_name=input("Enter task name:")

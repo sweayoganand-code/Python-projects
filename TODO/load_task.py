@@ -1,6 +1,6 @@
 
 import json
-from tasks import tasks
+from TODO.tasks import tasks
 
 def load_tasks():
     try:

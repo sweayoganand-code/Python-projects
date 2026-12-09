@@ -1,4 +1,4 @@
-from tasks import tasks
+from TODO.tasks import tasks
 
 def delete_task():
     task_id= int(input("Enter ID to delete:"))
